@@ -1,4 +1,4 @@
-## # With devopsfetch, you can easily:
+## With devopsfetch, you can easily:
 
 - Display all active ports and their associated services.
 - Retrieve detailed information about specific ports.
