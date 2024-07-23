@@ -20,5 +20,26 @@ A log rotation configuration file called `devopsfetch` was created with the inpu
 It was placed in the `/etc/logrotate.d/` directory
 
 ## Log Management
+To always view my logs, a monitoring script was configured to be created in the install_devopsfetch.sh script with the code below
+```
+LOG_FILE="/var/log/devopsfetch.log"
+
+while true; do
+    timestamp=$(date "+%Y-%m-%d %H:%M:%S")
+    echo "$timestamp: Running DevOpsFetch" >> $LOG_FILE
+    echo "$timestamp: Ports" >> $LOG_FILE
+    /usr/local/bin/devopsfetch -p >> $LOG_FILE
+    echo "$timestamp: Docker" >> $LOG_FILE
+    /usr/local/bin/devopsfetch -d >> $LOG_FILE
+    echo "$timestamp: Nginx" >> $LOG_FILE
+    /usr/local/bin/devopsfetch -n >> $LOG_FILE
+    echo "$timestamp: Users" >> $LOG_FILE
+    /usr/local/bin/devopsfetch -u >> $LOG_FILE
+    echo "---" >> $LOG_FILE
+    sleep 300  # Run every 5 minutes
+done
+EOF
+```
+
 
  
