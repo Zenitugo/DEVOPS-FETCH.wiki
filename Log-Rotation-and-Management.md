@@ -40,6 +40,7 @@ while true; do
 done
 EOF
 ```
+**Note: You can set the time to your preferred time**
 
 
  
