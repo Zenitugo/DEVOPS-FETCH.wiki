@@ -12,6 +12,12 @@ This is a comprehensive tool designed for DevOps professionals to efficiently re
 - Users: List all users and their last login times and provides detailed information about specific users.
 - Time Range: Display activities within a specified time range.
 
+### Key Benefits
+- Centralized information gathering
+- Improved troubleshooting efficiency
+- Enhanced security monitoring
+- Streamlined DevOps workflows
+
 ### Getting Started Guide
 Follow the steps in the Installation section to set up devopsfetch on your server.
 
