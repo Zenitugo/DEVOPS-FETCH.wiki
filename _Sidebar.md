@@ -8,3 +8,4 @@
   - [Advanced commands needed to use devopsfetch](Advanced-Commands)
 - [Configuration](configuration)
 - [Contributing](contributing)
+- [Troubleshooting](troubleshooting)
