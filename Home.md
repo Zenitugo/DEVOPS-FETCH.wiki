@@ -17,6 +17,7 @@ This is a comprehensive tool designed for DevOps professionals to efficiently re
 - Nginx: Display all Nginx domains and their ports and provides detailed configuration information for specific domains.
 - Users: List all users and their last login times and provides detailed information about specific users.
 - Time Range: Display activities within a specified time range.
+
 To see detailed information of the features of this tool check here [Features](features)
 
 ### Getting Started Guide
