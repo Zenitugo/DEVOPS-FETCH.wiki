@@ -8,5 +8,5 @@
   - [Advanced commands needed to use devopsfetch](Advanced-Commands)
 - [Configuration](configuration)
 - [Log Rotation and Management](Log-Rotation-and-Management)
-- [Contributing](Contributing)
+- [Contributions](Contributions)
 - [Troubleshooting](Troubleshooting)
