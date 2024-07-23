@@ -1,4 +1,4 @@
-
+## Basic Commands
 - Display help:
 ```
 devopsfetch -h  or devopsfetch --help
