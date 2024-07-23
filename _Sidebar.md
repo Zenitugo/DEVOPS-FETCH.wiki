@@ -3,4 +3,5 @@
   - [Introduction](home#introduction)
 - [Installation](installation)
 - [Usage](usage)
-  - [basic commands needed use devopsfetch](Basic-commands)
+  - [basic commands needed to use devopsfetch](Basic-Commands)
+  - [Advanced commands needed to use devopsfetch](Advanced-Commands)
