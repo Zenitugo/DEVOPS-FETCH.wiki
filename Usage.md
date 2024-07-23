@@ -4,3 +4,7 @@
 - Nginx: Display all Nginx domains and their ports and provides detailed configuration information for specific domains.
 - Users: List all users and their last login times and provides detailed information about specific users.
 - Time Range: Display activities within a specified time range.
+
+## To see a breakdown on how to use this tool, check the following sections
+- 
+-
