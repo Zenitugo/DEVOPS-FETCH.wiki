@@ -1,6 +1,7 @@
 ## Table of Contents
 - [Home](Home)
   - [Introduction](home#introduction)
+  - [Features](features)
 - [Installation](installation)
 - [Usage](usage)
   - [Basic commands needed to use devopsfetch](Basic-Commands)
