@@ -1,5 +1,3 @@
-## Troubleshooting
-
 ### Common Issues and Solutions:
 1. Service not starting
 - Solution: Check the service status with sudo systemctl status devopsfetch.service and review the logs for errors.
