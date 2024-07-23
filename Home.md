@@ -20,6 +20,6 @@ This is a comprehensive tool designed for DevOps professionals to efficiently re
 To see detailed information of the features of this tool check here [Features](features)
 
 ### Getting Started Guide
-Follow the steps in the Installation section to set up devopsfetch on your server.
+Follow the steps in the [Installation](installation) section to set up devopsfetch on your server.
 
 
