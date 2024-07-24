@@ -19,7 +19,3 @@ devopsfetch -n or devopsfetch --nginx
 ```
 devopsfetch -u  or devopsfetch --users
 ```
-- Display activities within a specified time range:
-```
-devopsfetch -t or devopsfetch --time
-```
