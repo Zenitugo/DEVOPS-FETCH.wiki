@@ -26,17 +26,17 @@ LOG_FILE="/var/log/devopsfetch.log"
 
 while true; do
     timestamp=$(date "+%Y-%m-%d %H:%M:%S")
-    echo "$timestamp: Running DevOpsFetch" >> $LOG_FILE
-    echo "$timestamp: Ports" >> $LOG_FILE
-    /usr/local/bin/devopsfetch -p >> $LOG_FILE
-    echo "$timestamp: Docker" >> $LOG_FILE
-    /usr/local/bin/devopsfetch -d >> $LOG_FILE
-    echo "$timestamp: Nginx" >> $LOG_FILE
-    /usr/local/bin/devopsfetch -n >> $LOG_FILE
-    echo "$timestamp: Users" >> $LOG_FILE
-    /usr/local/bin/devopsfetch -u >> $LOG_FILE
-    echo "---" >> $LOG_FILE
-    sleep 300  # Run every 5 minutes
+    echo "---" | sudo tee -a "${LOG_FILE}"
+    echo "${timestamp}: Running DevOpsFetch" | sudo tee -a "${LOG_FILE}"
+    echo "${timestamp}: Ports" | sudo tee -a "${LOG_FILE}"
+    /usr/local/bin/devopsfetch -p | sudo tee -a "${LOG_FILE}"
+    echo "${timestamp}: Docker" | sudo tee -a "${LOG_FILE}"
+    /usr/local/bin/devopsfetch -d | sudo tee -a "${LOG_FILE}"
+    echo "${timestamp}: Nginx" | sudo tee -a "${LOG_FILE}"
+    /usr/local/bin/devopsfetch -n | sudo tee -a "${LOG_FILE}"
+    echo "${timestamp}: Users" | sudo tee -a "${LOG_FILE}"
+    /usr/local/bin/devopsfetch -u | sudo tee -a "${LOG_FILE}"
+    sleep 120  # Run every 2 minutes
 done
 EOF
 ```
