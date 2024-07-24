@@ -23,7 +23,3 @@ Track user logins and activities:
 - Recent login history
 - Detailed user information
 
-## Configuration
-### Customizing Output
-- Modify the `format_table` function in the script to adjust table formatting.
-- Edit individual information retrieval functions to customize the data displayed.
