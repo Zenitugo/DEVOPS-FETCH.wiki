@@ -19,7 +19,7 @@ A log rotation configuration file called `devopsfetch` was created with the inpu
 
 It was placed in the `/etc/logrotate.d/` directory
 
-## Log Management
+## Log Management and Retrieval 
 To always view my logs, a monitoring script was configured to be created in the install_devopsfetch.sh script with the code below
 ```
 LOG_FILE="/var/log/devopsfetch.log"
@@ -41,6 +41,8 @@ done
 EOF
 ```
 **Note: You can set the time to your preferred time**
+
+**To retrieve logs cd into the** `/var/log/deveopsfetch.log`. 
 
 
  
