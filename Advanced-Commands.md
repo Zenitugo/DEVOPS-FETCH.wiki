@@ -15,5 +15,9 @@ devopsfetch -n <domain>
 ```
 - **Provide detailed information about a specific user**:
 ```
+devopsfetch -u <username>
+```
+- **To track activities on the server**:
+```
 devopsfetch -t <start_time> <end_time>
 ```
